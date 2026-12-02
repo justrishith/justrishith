@@ -6,12 +6,34 @@
 
 <p align="center">Student builder · AI, robotics, and desktop apps</p>
 
-## 🌱 In focus
+## 🖥️ Camp Console
 
-| Project | What it is |
-| --- | --- |
-| [**NUMA**](https://github.com/justrishith/numa) | A notch-resident assistant for Windows. |
-| [**Sentinel Hacks 2027**](https://www.sentinelhacks.tech) | A free, 12-hour hackathon in Sunnyvale for 50+ Bay Area builders. **January 23, 2027.** |
+```text
+┌─ CAMP CONSOLE ─────────────────────────────┐
+│ BUILD   NUMA / WINDOWS                    │
+│ EVENT   SENTINEL HACKS / JAN 23, 2027     │
+│ PLACE   SUNNYVALE, CA                     │
+└───────────────────────────────────────────┘
+```
+
+## 🧭 Forest Trail
+
+<table>
+  <tbody>
+    <tr>
+      <td align="center" width="50%">
+        <h3>01 · Root System — NUMA</h3>
+        <p>A notch-resident assistant for Windows.</p>
+        <p><a href="https://github.com/justrishith/numa">Follow the project trail →</a></p>
+      </td>
+      <td align="center" width="50%">
+        <h3>02 · Clearing — Sentinel Hacks 2027</h3>
+        <p>Free 12-hour hackathon for 50+ Bay Area builders. Sunnyvale · January 23, 2027.</p>
+        <p><a href="https://www.sentinelhacks.tech">Event details →</a></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## 🍂 A little about me
 
