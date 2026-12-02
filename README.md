@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/256188381?v=4" width="180" alt="Rowlet in a leafy green hat" />
+  <img src="./rowlet-campfire.gif" width="100%" alt="Animated terminal-art Rowlet by a campfire, with the YOLO and Pull Shark achievements rising as smoke" />
 </p>
 
 <h1 align="center">Hi, I'm Rishith 🍃</h1>
