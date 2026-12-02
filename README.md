@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./rowlet-campfire-hq.gif" width="100%" alt="Animated terminal-art Rowlet sitting against a tree beside a campfire, with the YOLO and Pull Shark achievements rising as smoke" />
+  <img src="./rowlet-campfire-hq2.gif" width="100%" alt="Animated terminal-art Rowlet sitting against a tree beside a campfire, with the YOLO and Pull Shark achievements rising as smoke" />
 </p>
 
 <h1 align="center">Hi, I'm Rishith 🍃</h1>
