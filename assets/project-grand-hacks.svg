@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="220" viewBox="0 0 460 220">
+  <rect width="460" height="220" rx="18" fill="#E5E5E6"/>
+  <rect x="0" y="0" width="460" height="9" rx="9" fill="#FFB000"/>
+  <path d="M130 106 L230 42 L330 106 L298 106 L298 150 L162 150 L162 106 Z" fill="#252B35"/>
+  <rect x="208" y="92" width="44" height="58" rx="5" fill="#FF7A1A"/>
+  <text x="28" y="150" fill="#252B35" font-family="system-ui, sans-serif" font-size="28" font-weight="700">Grand Hacks</text>
+  <text x="28" y="178" fill="#6D788A" font-family="system-ui, sans-serif" font-size="14">Student hackathon organizer in San Francisco</text>
+  <text x="28" y="201" fill="#A96D64" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">ORGANIZER  ·  SAN FRANCISCO  ·  2026</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="220" viewBox="0 0 460 220">
+  <rect width="460" height="220" rx="18" fill="#D1D2D4"/>
+  <rect x="0" y="0" width="460" height="9" rx="9" fill="#FFB000"/>
+  <circle cx="218" cy="88" r="50" fill="#252B35"/>
+  <circle cx="218" cy="88" r="33" fill="#A6AFBD"/>
+  <circle cx="218" cy="88" r="18" fill="#D1D2D4"/>
+  <path d="M218 38 V138 M168 88 H268 M182 52 L254 124 M254 52 L182 124" stroke="#6D788A" stroke-width="2" opacity="0.7"/>
+  <circle cx="218" cy="88" r="4" fill="#FF7A1A"/>
+  <text x="28" y="150" fill="#252B35" font-family="system-ui, sans-serif" font-size="28" font-weight="700">Asterlight</text>
+  <text x="28" y="178" fill="#6D788A" font-family="system-ui, sans-serif" font-size="14">A public observatory for NASA's infrared sky</text>
+  <text x="28" y="201" fill="#A96D64" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">MOST INSPIRATIONAL · NASA SPACE APPS</text>
+</svg>
