@@ -25,7 +25,7 @@
 ## Hackathons
 
 - [Sentinel Hacks](https://sentinelhacks.tech), free 12-hour Bay Area hackathon
-- Grand Hacks, student hackathon organizer in San Francisco
+- [Grand Hacks](https://www.grandhacks.org/) student hackathon organizer in San Francisc
 
 ## Award
 
